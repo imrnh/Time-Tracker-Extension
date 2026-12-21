@@ -1,0 +1,4 @@
+#!/bin/sh
+# Launch the GNOME Time Tracker background service from an installed package.
+export PYTHONPATH="/usr/lib/gnome-time-tracker${PYTHONPATH:+:$PYTHONPATH}"
+exec /usr/bin/python3 -m gnome_time_tracker "$@"

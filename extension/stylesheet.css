@@ -1,0 +1,1254 @@
+/* Time Tracker — GNOME Shell 50 popup styles */
+
+/* ---------- Top bar indicator ---------- */
+.tt-panel-button {
+    spacing: 4px;
+}
+
+.tt-panel-time {
+    font-size: 13px;
+    font-weight: 700;
+    padding: 0 3px;
+}
+
+/* ---------- Attached popup surface / fixed root ---------- */
+.popup-menu-content.tt-panel-menu {
+    padding: 0;
+}
+
+.tt-menu-item,
+.tt-menu-item.popup-inactive-menu-item {
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    background-color: transparent;
+    spacing: 0;
+}
+
+.tt-menu-item .popup-menu-ornament {
+    width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.tt-root {
+    width: 900px;
+    height: 640px;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.tt-root.tt-light {
+    color: rgba(0, 0, 0, 0.86);
+}
+
+.tt-shell {
+    padding: 14px 16px 8px 16px;
+    spacing: 10px;
+}
+
+/* ---------- Tab bar ---------- */
+.tt-tabbar {
+    spacing: 8px;
+}
+
+.tt-tab {
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: inherit;
+    min-height: 18px;
+}
+
+.tt-dark .tt-tab {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.10);
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.tt-dark .tt-tab:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.tt-light .tt-tab {
+    background-color: rgba(0, 0, 0, 0.045);
+    border-color: rgba(0, 0, 0, 0.10);
+    color: rgba(0, 0, 0, 0.80);
+}
+
+.tt-light .tt-tab:hover {
+    background-color: rgba(0, 0, 0, 0.09);
+}
+
+.tt-tab-label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.tt-tab.tt-active {
+    border-color: transparent;
+}
+
+.tt-tab.tt-active .tt-tab-label {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* ---------- Sync banner / footer ---------- */
+.tt-banner {
+    spacing: 8px;
+    padding: 7px 11px;
+    border-radius: 9px;
+}
+
+.tt-dark .tt-banner {
+    background-color: rgba(230, 45, 66, 0.20);
+    border: 1px solid rgba(255, 123, 114, 0.35);
+}
+
+.tt-light .tt-banner {
+    background-color: rgba(192, 28, 40, 0.08);
+    border: 1px solid rgba(192, 28, 40, 0.25);
+}
+
+.tt-banner-icon {
+    color: #ff7b72;
+}
+
+.tt-light .tt-banner-icon {
+    color: #c01c28;
+}
+
+.tt-banner-text {
+    font-size: 12px;
+}
+
+.tt-footer {
+    spacing: 6px;
+    padding: 0 6px;
+    min-height: 20px;
+}
+
+.tt-sync-label {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.tt-dark .tt-sync-label {
+    color: rgba(255, 255, 255, 0.70);
+}
+
+.tt-light .tt-sync-label {
+    color: rgba(0, 0, 0, 0.62);
+}
+
+.tt-dot {
+    border-radius: 4px;
+}
+
+.tt-dot-synced {
+    background-color: #33d17a;
+}
+
+.tt-light .tt-dot-synced {
+    background-color: #1b855e;
+}
+
+.tt-dot-pending {
+    background-color: #f6d32d;
+}
+
+.tt-light .tt-dot-pending {
+    background-color: #c88800;
+}
+
+.tt-dot-not-connected {
+    background-color: #9a9996;
+}
+
+.tt-light .tt-dot-not-connected {
+    background-color: #8a8a87;
+}
+
+/* ---------- Shared surfaces and text ---------- */
+.tt-card {
+    padding: 16px;
+    border-radius: 14px;
+    spacing: 0;
+}
+
+.tt-dark .tt-card {
+    background-color: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.tt-light .tt-card {
+    background-color: rgba(0, 0, 0, 0.028);
+    border: 1px solid rgba(0, 0, 0, 0.11);
+}
+
+.tt-dark .tt-muted {
+    color: rgba(255, 255, 255, 0.62);
+}
+
+.tt-light .tt-muted {
+    color: rgba(0, 0, 0, 0.58);
+}
+
+.tt-note {
+    font-size: 12px;
+}
+
+.tt-small {
+    font-size: 11px;
+}
+
+.tt-body {
+    font-size: 13px;
+}
+
+.tt-error {
+    font-size: 12px;
+    font-weight: 500;
+    color: #ff7b72;
+}
+
+.tt-light .tt-error {
+    color: #c01c28;
+}
+
+.tt-dark .tt-placeholder {
+    color: rgba(255, 255, 255, 0.46);
+}
+
+.tt-light .tt-placeholder {
+    color: rgba(0, 0, 0, 0.42);
+}
+
+.tt-section-title {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.tt-dialog-title {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.tt-total {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.tt-h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.tt-mono,
+.tt-code {
+    font-family: "DejaVu Sans Mono", "Liberation Mono", monospace;
+}
+
+.tt-divider {
+    height: 1px;
+    margin: 0;
+}
+
+.tt-dark .tt-divider {
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.tt-light .tt-divider {
+    background-color: rgba(0, 0, 0, 0.10);
+}
+
+.tt-icon-success {
+    color: #33d17a;
+}
+
+.tt-light .tt-icon-success {
+    color: #1b855e;
+}
+
+.tt-icon-light {
+    color: #ffffff;
+}
+
+.tt-empty {
+    font-size: 13px;
+    padding: 18px 10px;
+}
+
+.tt-dark .tt-empty {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.tt-light .tt-empty {
+    color: rgba(0, 0, 0, 0.52);
+}
+
+/* ---------- Layout helpers ---------- */
+.tt-row {
+    spacing: 10px;
+}
+
+.tt-row-tight {
+    spacing: 6px;
+}
+
+.tt-col {
+    spacing: 9px;
+}
+
+.tt-col-tight {
+    spacing: 4px;
+}
+
+.tt-page {
+    spacing: 10px;
+}
+
+.tt-form {
+    spacing: 9px;
+}
+
+/* ---------- Fields, dropdowns ---------- */
+.tt-field {
+    padding: 7px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    min-height: 22px;
+}
+
+.tt-controls {
+    min-height: 0;
+}
+
+.tt-dropdown {
+    padding: 8px 10px;
+    min-height: 20px;
+}
+
+.tt-dark .tt-field {
+    background-color: rgba(255, 255, 255, 0.075);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    caret-color: #ffffff;
+}
+
+.tt-dark .tt-field:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.tt-dark .tt-field:focus {
+    background-color: rgba(255, 255, 255, 0.10);
+    border-color: rgba(255, 255, 255, 0.62);
+}
+
+.tt-light .tt-field {
+    background-color: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(0, 0, 0, 0.17);
+    color: rgba(0, 0, 0, 0.90);
+    caret-color: rgba(0, 0, 0, 0.90);
+}
+
+.tt-light .tt-field:hover {
+    background-color: #ffffff;
+}
+
+.tt-light .tt-field:focus {
+    background-color: #ffffff;
+    border-color: rgba(0, 0, 0, 0.58);
+}
+
+.tt-dark .tt-field.tt-invalid {
+    border-color: #ff7b72;
+}
+
+.tt-light .tt-field.tt-invalid {
+    border-color: #c01c28;
+}
+
+.tt-dropdown-label {
+    font-size: 13px;
+}
+
+.tt-dropdown-chevron {
+    margin-left: 6px;
+}
+
+.tt-placeholder {
+    font-weight: 400;
+}
+
+.tt-hint {
+    font-size: 12px;
+}
+
+.tt-dark .tt-hint {
+    color: rgba(255, 255, 255, 0.60);
+}
+
+.tt-light .tt-hint {
+    color: rgba(0, 0, 0, 0.55);
+}
+
+/* ---------- Buttons ---------- */
+.tt-btn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 20px;
+}
+
+.tt-dark .tt-btn {
+    background-color: rgba(255, 255, 255, 0.085);
+    border-color: rgba(255, 255, 255, 0.13);
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.tt-dark .tt-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.tt-light .tt-btn {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-color: rgba(0, 0, 0, 0.11);
+    color: rgba(0, 0, 0, 0.86);
+}
+
+.tt-light .tt-btn:hover {
+    background-color: rgba(0, 0, 0, 0.09);
+}
+
+.tt-btn:active {
+    opacity: 0.88;
+}
+
+.tt-btn.tt-primary {
+    color: #ffffff;
+    border-color: transparent;
+    font-weight: 700;
+}
+
+.tt-btn.tt-primary:hover {
+    opacity: 0.90;
+}
+
+.tt-btn.tt-danger {
+    background-color: #c01c28;
+    border-color: transparent;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.tt-btn.tt-danger:hover {
+    background-color: #e01b24;
+}
+
+.tt-dark .tt-btn.tt-danger {
+    background-color: #c01c28;
+    border-color: transparent;
+    color: #ffffff;
+}
+
+.tt-icon-btn {
+    padding: 5px;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: inherit;
+    min-width: 20px;
+    min-height: 20px;
+}
+
+.tt-dark .tt-btn.tt-icon-btn {
+    padding: 6px 8px;
+    background-color: rgba(255, 255, 255, 0.085);
+    border-color: rgba(255, 255, 255, 0.13);
+}
+
+.tt-dark .tt-btn.tt-icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.tt-light .tt-btn.tt-icon-btn {
+    padding: 6px 8px;
+    background-color: rgba(0, 0, 0, 0.05);
+    border-color: rgba(0, 0, 0, 0.11);
+}
+
+.tt-light .tt-btn.tt-icon-btn:hover {
+    background-color: rgba(0, 0, 0, 0.09);
+}
+
+.tt-row-action {
+    padding: 4px;
+    min-width: 16px;
+    min-height: 16px;
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+}
+
+.tt-dark .tt-row-action,
+.tt-dark .tt-btn.tt-row-action {
+    color: rgba(255, 255, 255, 0.64);
+    background-color: transparent;
+    border: none;
+}
+
+.tt-light .tt-row-action,
+.tt-light .tt-btn.tt-row-action {
+    color: rgba(0, 0, 0, 0.60);
+    background-color: transparent;
+    border: none;
+}
+
+.tt-dark .tt-row-action:hover,
+.tt-dark .tt-btn.tt-row-action:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.tt-light .tt-row-action:hover,
+.tt-light .tt-btn.tt-row-action:hover {
+    color: rgba(0, 0, 0, 0.9);
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.tt-add-btn {
+    padding: 0;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    border-radius: 8px;
+}
+
+.tt-start-btn {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border-radius: 22px;
+    border: 2px solid transparent;
+    color: #ffffff;
+}
+
+.tt-start-btn:hover {
+    border-color: rgba(255, 255, 255, 0.45);
+}
+
+.tt-start-btn:focus {
+    border-color: rgba(255, 255, 255, 0.85);
+}
+
+.tt-start-btn.tt-stop-btn {
+    background-color: #c01c28;
+    border-radius: 8px;
+}
+
+.tt-start-btn.tt-stop-btn:hover {
+    background-color: #e01b24;
+}
+
+.tt-startfrom-btn {
+    min-width: 168px;
+}
+
+.tt-dark .tt-startfrom-btn {
+    background-color: rgba(255, 255, 255, 0.075);
+}
+
+.tt-light .tt-startfrom-btn {
+    background-color: rgba(255, 255, 255, 0.82);
+}
+
+/* ---------- Selected toggles (mode / dashboard / period) ---------- */
+.tt-toggle {
+    padding: 6px 13px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    min-height: 18px;
+}
+
+.tt-dark .tt-toggle {
+    background-color: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.tt-dark .tt-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.tt-light .tt-toggle {
+    background-color: rgba(0, 0, 0, 0.04);
+    border-color: rgba(0, 0, 0, 0.11);
+    color: rgba(0, 0, 0, 0.80);
+}
+
+.tt-light .tt-toggle:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.tt-dark .tt-toggle.tt-toggle-active,
+.tt-light .tt-toggle.tt-toggle-active {
+    color: #ffffff;
+    border-color: transparent;
+}
+
+.tt-period-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ---------- Running timer ---------- */
+.tt-running-card {
+    spacing: 14px;
+    padding: 13px 16px;
+    border-radius: 12px;
+}
+
+.tt-dark .tt-running-card {
+    background-color: rgba(255, 255, 255, 0.065);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.tt-light .tt-running-card {
+    background-color: rgba(0, 0, 0, 0.035);
+    border: 1px solid rgba(0, 0, 0, 0.11);
+}
+
+.tt-running-info {
+    spacing: 3px;
+}
+
+.tt-running-time {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+/* ---------- Previous entries: embedded scroll panel ---------- */
+.tt-entries-panel {
+    border-radius: 10px;
+    padding: 0;
+    spacing: 0;
+    min-height: 80px;
+}
+
+.tt-dark .tt-entries-panel {
+    background-color: rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.tt-light .tt-entries-panel {
+    background-color: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.tt-entry-cols {
+    spacing: 6px;
+}
+
+.tt-entry-head {
+    padding: 8px 10px;
+}
+
+.tt-entry-head-cell {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.tt-dark .tt-entry-head-cell {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.tt-light .tt-entry-head-cell {
+    color: rgba(0, 0, 0, 0.52);
+}
+
+.tt-entries-scroll {
+    padding: 0;
+    min-height: 40px;
+}
+
+.tt-entries-list {
+    spacing: 0;
+    padding: 0;
+}
+
+.tt-entry-row {
+    padding: 7px 10px;
+}
+
+.tt-dark .tt-entry-row {
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.tt-light .tt-entry-row {
+    border-top: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.tt-dark .tt-entry-row:hover {
+    background-color: rgba(255, 255, 255, 0.055);
+}
+
+.tt-light .tt-entry-row:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+.tt-entry-cell {
+    font-size: 12px;
+}
+
+.tt-entry-strong {
+    font-weight: 600;
+}
+
+.tt-dark .tt-entry-muted {
+    color: rgba(255, 255, 255, 0.60);
+}
+
+.tt-light .tt-entry-muted {
+    color: rgba(0, 0, 0, 0.56);
+}
+
+.tt-entry-value {
+    font-weight: 600;
+}
+
+/* ---------- Dashboard ---------- */
+.tt-dash-page {
+    spacing: 12px;
+    padding: 2px 2px 0 2px;
+}
+
+.tt-dash-scroll {
+    padding: 0;
+}
+
+.tt-dash-content {
+    spacing: 18px;
+    padding: 4px 4px 10px 4px;
+}
+
+.tt-bar-section {
+    spacing: 8px;
+}
+
+.tt-section-caption {
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.tt-bar-row {
+    spacing: 10px;
+}
+
+.tt-bar-label {
+    font-size: 12px;
+}
+
+.tt-bar-track {
+    border-radius: 5px;
+    padding: 0;
+    spacing: 0;
+}
+
+.tt-dark .tt-bar-track {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.tt-light .tt-bar-track {
+    background-color: rgba(0, 0, 0, 0.07);
+}
+
+.tt-bar-fill {
+    border-radius: 5px;
+}
+
+.tt-bar-value {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ---------- Manual entry ---------- */
+.tt-manual-page {
+    spacing: 10px;
+    padding: 6px 4px 2px 4px;
+}
+
+.tt-baseline-note {
+    margin-top: 20px;
+}
+
+.tt-manual-page .tt-dialog-actions {
+    margin-top: 8px;
+}
+
+/* ---------- Projects ---------- */
+.tt-projects-page {
+    spacing: 18px;
+    padding: 2px;
+}
+
+.tt-proj-col {
+    spacing: 10px;
+}
+
+.tt-list-panel {
+    border-radius: 10px;
+    padding: 6px;
+    min-height: 120px;
+}
+
+.tt-dark .tt-list-panel {
+    background-color: rgba(0, 0, 0, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.tt-light .tt-list-panel {
+    background-color: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.tt-list-scroll {
+    padding: 0;
+}
+
+.tt-list {
+    spacing: 2px;
+    padding: 0;
+}
+
+.tt-list-row {
+    spacing: 4px;
+    padding: 2px;
+    border-radius: 8px;
+}
+
+.tt-list-item {
+    padding: 7px 9px;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: inherit;
+    text-align: left;
+    min-height: 18px;
+}
+
+.tt-dark .tt-list-item {
+    color: rgba(255, 255, 255, 0.90);
+}
+
+.tt-light .tt-list-item {
+    color: rgba(0, 0, 0, 0.84);
+}
+
+.tt-dark .tt-list-item:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.tt-light .tt-list-item:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.tt-dark .tt-list-item.tt-selected {
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.tt-light .tt-list-item.tt-selected {
+    background-color: rgba(0, 0, 0, 0.075);
+}
+
+.tt-list-item-label {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.tt-list-edit-row {
+    padding: 1px 0;
+}
+
+.tt-list-empty {
+    width: 350px;
+}
+
+/* ---------- Settings ---------- */
+.tt-settings-scroll {
+    padding: 0;
+}
+
+.tt-settings {
+    spacing: 14px;
+    padding: 2px 5px 12px 4px;
+}
+
+.tt-settings-card {
+    spacing: 10px;
+    padding: 14px 16px;
+    border-radius: 10px;
+}
+
+.tt-dark .tt-settings-card {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.tt-light .tt-settings-card {
+    background-color: rgba(255, 255, 255, 0.52);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.tt-awaiting-card {
+    spacing: 9px;
+    padding: 12px 14px;
+    border-radius: 9px;
+}
+
+.tt-dark .tt-awaiting-card {
+    background-color: rgba(0, 0, 0, 0.20);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.tt-light .tt-awaiting-card {
+    background-color: rgba(0, 0, 0, 0.035);
+    border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.tt-code {
+    font-size: 26px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 9px;
+}
+
+.tt-dark .tt-code {
+    background-color: rgba(255, 255, 255, 0.085);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+.tt-light .tt-code {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.14);
+    color: rgba(0, 0, 0, 0.9);
+}
+
+/* ---------- In-panel overlays: dropdowns, dialogs ---------- */
+.tt-scrim {
+    background-color: rgba(0, 0, 0, 0.42);
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    min-height: 0;
+    min-width: 0;
+}
+
+.tt-scrim.tt-scrim-menu {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+.tt-popover {
+    padding: 6px;
+    border-radius: 12px;
+    spacing: 0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+}
+
+.tt-dark .tt-popover {
+    background-color: #2c2c2c;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.tt-light .tt-popover {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.14);
+    color: rgba(0, 0, 0, 0.86);
+}
+
+.tt-popover-scroll {
+    padding: 0;
+}
+
+.tt-popover-list {
+    spacing: 2px;
+    padding: 0;
+}
+
+.tt-popover-item {
+    padding: 7px 8px;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: inherit;
+    text-align: left;
+    min-height: 20px;
+}
+
+.tt-dark .tt-popover-item {
+    color: rgba(255, 255, 255, 0.90);
+}
+
+.tt-light .tt-popover-item {
+    color: rgba(0, 0, 0, 0.84);
+}
+
+.tt-dark .tt-popover-item:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.tt-light .tt-popover-item:hover {
+    background-color: rgba(0, 0, 0, 0.055);
+}
+
+.tt-dark .tt-popover-item.tt-selected {
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.tt-light .tt-popover-item.tt-selected {
+    background-color: rgba(0, 0, 0, 0.065);
+}
+
+.tt-popover-item-box {
+    spacing: 6px;
+}
+
+.tt-popover-item-label {
+    font-size: 13px;
+}
+
+.tt-popover-empty {
+    padding: 12px 8px;
+    font-size: 12px;
+}
+
+.tt-dark .tt-popover-empty {
+    color: rgba(255, 255, 255, 0.58);
+}
+
+.tt-light .tt-popover-empty {
+    color: rgba(0, 0, 0, 0.54);
+}
+
+.tt-popover-note-wrap {
+    padding: 7px 8px 5px 8px;
+}
+
+.tt-popover-note {
+    font-size: 11.5px;
+}
+
+.tt-selected-mark {
+    margin-right: 1px;
+}
+
+.tt-dialog {
+    padding: 18px 20px;
+    border-radius: 14px;
+    spacing: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.44);
+}
+
+.tt-dark .tt-dialog {
+    background-color: #2c2c2c;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.tt-light .tt-dialog {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.14);
+    color: rgba(0, 0, 0, 0.86);
+}
+
+.tt-dialog-actions {
+    spacing: 8px;
+    margin-top: 4px;
+}
+
+.tt-dialog-label {
+    width: 42px;
+}
+
+/* ---------- Accent colours ---------- */
+/* blue */
+.tt-accent-blue .tt-tab.tt-active,
+.tt-accent-blue .tt-toggle.tt-toggle-active,
+.tt-accent-blue .tt-btn.tt-primary,
+.tt-accent-blue .tt-start-btn {
+    background-color: #3584e4;
+}
+.tt-accent-blue .tt-bar-fill {
+    background-color: #3584e4;
+}
+.tt-accent-blue .tt-selected-mark {
+    color: #62a0ea;
+}
+.tt-light.tt-accent-blue .tt-selected-mark {
+    color: #1c71d8;
+}
+
+/* teal */
+.tt-accent-teal .tt-tab.tt-active,
+.tt-accent-teal .tt-toggle.tt-toggle-active,
+.tt-accent-teal .tt-btn.tt-primary,
+.tt-accent-teal .tt-start-btn {
+    background-color: #2190a4;
+}
+.tt-accent-teal .tt-bar-fill {
+    background-color: #2190a4;
+}
+.tt-accent-teal .tt-selected-mark {
+    color: #5bc8d9;
+}
+.tt-light.tt-accent-teal .tt-selected-mark {
+    color: #157f92;
+}
+
+/* green */
+.tt-accent-green .tt-tab.tt-active,
+.tt-accent-green .tt-toggle.tt-toggle-active,
+.tt-accent-green .tt-btn.tt-primary,
+.tt-accent-green .tt-start-btn {
+    background-color: #3a944a;
+}
+.tt-accent-green .tt-bar-fill {
+    background-color: #3a944a;
+}
+.tt-accent-green .tt-selected-mark {
+    color: #57c46a;
+}
+.tt-light.tt-accent-green .tt-selected-mark {
+    color: #2b7a39;
+}
+
+/* yellow */
+.tt-accent-yellow .tt-tab.tt-active,
+.tt-accent-yellow .tt-toggle.tt-toggle-active,
+.tt-accent-yellow .tt-btn.tt-primary,
+.tt-accent-yellow .tt-start-btn {
+    background-color: #c88800;
+}
+.tt-accent-yellow .tt-bar-fill {
+    background-color: #c88800;
+}
+.tt-accent-yellow .tt-selected-mark {
+    color: #f5c211;
+}
+.tt-light.tt-accent-yellow .tt-selected-mark {
+    color: #9c6a00;
+}
+
+/* orange */
+.tt-accent-orange .tt-tab.tt-active,
+.tt-accent-orange .tt-toggle.tt-toggle-active,
+.tt-accent-orange .tt-btn.tt-primary,
+.tt-accent-orange .tt-start-btn {
+    background-color: #e66100;
+}
+.tt-accent-orange .tt-bar-fill {
+    background-color: #e66100;
+}
+.tt-accent-orange .tt-selected-mark {
+    color: #ff8c42;
+}
+.tt-light.tt-accent-orange .tt-selected-mark {
+    color: #c34f00;
+}
+
+/* red */
+.tt-accent-red .tt-tab.tt-active,
+.tt-accent-red .tt-toggle.tt-toggle-active,
+.tt-accent-red .tt-btn.tt-primary,
+.tt-accent-red .tt-start-btn {
+    background-color: #e01b24;
+}
+.tt-accent-red .tt-bar-fill {
+    background-color: #e01b24;
+}
+.tt-accent-red .tt-selected-mark {
+    color: #ff7b72;
+}
+.tt-light.tt-accent-red .tt-selected-mark {
+    color: #c01c28;
+}
+
+/* pink */
+.tt-accent-pink .tt-tab.tt-active,
+.tt-accent-pink .tt-toggle.tt-toggle-active,
+.tt-accent-pink .tt-btn.tt-primary,
+.tt-accent-pink .tt-start-btn {
+    background-color: #d56199;
+}
+.tt-accent-pink .tt-bar-fill {
+    background-color: #d56199;
+}
+.tt-accent-pink .tt-selected-mark {
+    color: #f08bb8;
+}
+.tt-light.tt-accent-pink .tt-selected-mark {
+    color: #b94b83;
+}
+
+/* purple */
+.tt-accent-purple .tt-tab.tt-active,
+.tt-accent-purple .tt-toggle.tt-toggle-active,
+.tt-accent-purple .tt-btn.tt-primary,
+.tt-accent-purple .tt-start-btn {
+    background-color: #9141ac;
+}
+.tt-accent-purple .tt-bar-fill {
+    background-color: #9141ac;
+}
+.tt-accent-purple .tt-selected-mark {
+    color: #c061cb;
+}
+.tt-light.tt-accent-purple .tt-selected-mark {
+    color: #813d9c;
+}
+
+/* slate */
+.tt-accent-slate .tt-tab.tt-active,
+.tt-accent-slate .tt-toggle.tt-toggle-active,
+.tt-accent-slate .tt-btn.tt-primary,
+.tt-accent-slate .tt-start-btn {
+    background-color: #6f8396;
+}
+.tt-accent-slate .tt-bar-fill {
+    background-color: #6f8396;
+}
+.tt-accent-slate .tt-selected-mark {
+    color: #9eb2c4;
+}
+.tt-light.tt-accent-slate .tt-selected-mark {
+    color: #586e82;
+}
+
+/* Danger buttons must keep their red colour on every accent. */
+.tt-btn.tt-danger {
+    background-color: #c01c28;
+    color: #ffffff;
+}
+
+.tt-stop-btn.tt-start-btn {
+    background-color: #c01c28;
+}
+
+/* Inactive buttons (JS sets reactive/can-focus false too). */
+.tt-disabled {
+    opacity: 0.55;
+}
